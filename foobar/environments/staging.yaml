@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=https://github.com/jjsiv-homelab/infra-helm-charts/raw/refs/heads/main/tenant-environment/values.schema.json
+
+namespaces:
+  suffixes:
+    staging:
+      type: standard
